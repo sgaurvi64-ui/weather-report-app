@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "517332623664",
+    "project_id": "weatherreport-db1a5",
+    "storage_bucket": "weatherreport-db1a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517332623664:android:2161163be67219c6d2e8f5",
+        "android_client_info": {
+          "package_name": "com.example.gaurvi_dart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "517332623664-8ilonlq6o2hp2lqfl81d0u9t587skt2m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvWnFBcgJl_BQiWIKD-7laXaAhyRUn9l0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "517332623664-8ilonlq6o2hp2lqfl81d0u9t587skt2m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "517332623664-bt0o08bijsoibr4gvqdte5csb3vgkm67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myname.weatherreport"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517332623664:android:1338411ccb884732d2e8f5",
+        "android_client_info": {
+          "package_name": "com.myname.weatherreport"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "517332623664-8ilonlq6o2hp2lqfl81d0u9t587skt2m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvWnFBcgJl_BQiWIKD-7laXaAhyRUn9l0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "517332623664-8ilonlq6o2hp2lqfl81d0u9t587skt2m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "517332623664-bt0o08bijsoibr4gvqdte5csb3vgkm67.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myname.weatherreport"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
